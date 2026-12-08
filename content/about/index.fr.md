@@ -2,14 +2,14 @@
 slug: about
 title: "À propos"
 date: 2023-08-05T00:36:12.000-07:00
-lastmod: 2026-09-30T00:00:00.000-07:00
+lastmod: 2026-12-08T00:00:00.000-07:00
 description: "Architecte d'IA et de données, informaticien et éternel apprenant."
 summary: "Esprit curieux. Architecte d'IA et de données. Professionnel global."
 keywords: ["mariomenjr.com", "mariomenjr", "Architecte IA", "Ingénieur Logiciel"]
 showEdit: false
 ---
 
-{{< figure src="about.jpg" title="Mario Menjivar" caption="Parc du Retiro, Madrid. Septembre 2026.">}}
+{{< figure src="about.jpg" title="Mario Menjivar" caption="Parc du Retiro, Madrid. Novembre 2026.">}}
 
 Je m’appelle **Mario Menjívar**. Je suis un esprit curieux, informaticien et immigrant. Originaire d'El Salvador, j'ai passé plus d'une décennie à vivre et à travailler dans le sud de la Californie, et aujourd'hui, je vous écris depuis l'Espagne.
 

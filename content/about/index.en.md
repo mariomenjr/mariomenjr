@@ -2,14 +2,14 @@
 slug: about
 title: "About"
 date: 2023-06-03T11:36:12.000-07:00
-lastmod: 2026-09-30T00:00:00.000-07:00
+lastmod: 2026-12-08T00:00:00.000-07:00
 description: "AI & Data Architect, Computer Scientist, and lifelong learner."
 summary: "Curiosity-driven human. AI & Data Architect. Global Professional."
 keywords: ["mariomenjr.com", "mariomenjr", "AI Architect", "Software Engineer"]
 showEdit: false
 ---
 
-{{< figure src="about.jpg" title="Mario Menjivar" caption="El Retiro Park, Madrid. September 2026.">}}
+{{< figure src="about.jpg" title="Mario Menjivar" caption="El Retiro Park, Madrid. November 2026.">}}
 
 My name is **Mario Menjívar**, and I am a curiosity-driven human, computer scientist, and immigrant. Originally from El Salvador, I spent over a decade living and working in Southern California, and today I'm writing to you from Spain.
 

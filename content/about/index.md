@@ -2,14 +2,14 @@
 slug: about
 title: "Sobre mí"
 date: 2023-06-03T11:36:12.000-07:00
-lastmod: 2026-09-30T00:00:00.000-07:00
+lastmod: 2026-12-08T00:00:00.000-07:00
 description: "Arquitecto de IA y Datos, científico de la computación y aprendiz constante."
 summary: "Humano curioso. Arquitecto de IA y Datos. Profesional global."
 keywords: ["mariomenjr.com", "mariomenjr", "Arquitecto de IA", "Ingeniero de Software"]
 showEdit: false
 ---
 
-{{< figure src="about.jpg" title="Mario Menjivar" caption="Parque de El Retiro, Madrid. Septiembre de 2026.">}}
+{{< figure src="about.jpg" title="Mario Menjivar" caption="Parque de El Retiro, Madrid. Noviembre de 2026.">}}
 
 Mi nombre es **Mario Menjívar**, y soy un humano curioso, científico de la computación e inmigrante. Originario de El Salvador, pasé más de una década viviendo y trabajando en el sur de California, y hoy los saludo desde España.
 
