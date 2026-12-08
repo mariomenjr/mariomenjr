@@ -9,7 +9,7 @@ keywords: ["mariomenjr.com", "mariomenjr", "AI Architect", "Software Engineer"]
 showEdit: false
 ---
 
-{{< figure src="about.jpg" title="Mario Menjivar" caption="Segovia, Spain. September 2026.">}}
+{{< figure src="about.jpg" title="Mario Menjivar" caption="El Retiro Park, Madrid. September 2026.">}}
 
 My name is **Mario Menjívar**, and I am a curiosity-driven human, computer scientist, and immigrant. Originally from El Salvador, I spent over a decade living and working in Southern California, and today I'm writing to you from Spain.
 

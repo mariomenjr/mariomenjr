@@ -9,7 +9,7 @@ keywords: ["mariomenjr.com", "mariomenjr", "Arquitecto de IA", "Ingeniero de Sof
 showEdit: false
 ---
 
-{{< figure src="about.jpg" title="Mario Menjivar" caption="Segovia, España. Septiembre de 2026.">}}
+{{< figure src="about.jpg" title="Mario Menjivar" caption="Parque de El Retiro, Madrid. Septiembre de 2026.">}}
 
 Mi nombre es **Mario Menjívar**, y soy un humano curioso, científico de la computación e inmigrante. Originario de El Salvador, pasé más de una década viviendo y trabajando en el sur de California, y hoy los saludo desde España.
 
